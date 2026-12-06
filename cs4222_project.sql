@@ -159,3 +159,29 @@ INSERT INTO co_investigator VALUES
 INSERT INTO research_assistant VALUES
     (101, '900000001'), (101, '900000003'),
     (102, '900000001'), (102, '900000002'), (102, '900000004');                       -- 900000001 at max
+
+SELECT *
+FROM graduate_student S;
+
+SELECT *
+FROM professor PF;
+
+SELECT *
+FROM project PJ;
+
+SELECT *
+FROM department D;
+
+SELECT *
+FROM co_investigator CI;
+
+SELECT *
+FROM research_assistant RA;
+
+SELECT *
+FROM project PJ INNER JOIN research_assistant RA ON PJ.pno = RA.pno
+INNER JOIN graduate_student S ON RA.student_ssn = S.ssn
+INNER JOIN professor PF ON PF.ssn = PJ.pi_ssn
+INNER JOIN co_investigator CI ON CI.pno = PJ.pno
+INNER JOIN department D ON D.dno = PF.dno
+;
