@@ -1,3 +1,7 @@
+// Grecia Vale
+// Karan Kapadia
+// William Lopez
+
 import java.math.BigDecimal;
 import java.sql.*;
 import java.util.Scanner;
@@ -5,7 +9,7 @@ import java.util.Scanner;
 // Run: java -cp .:postgresql-42.x.jar UniversityDB   (Windows: use ; not :)
 public class UniversityDB {
     // Change your_db_name to your database on cs1.calstatela.edu
-    static final String URL = "jdbc:postgresql://cs1.calstatela.edu:5432/hp422201f2621p";
+    static final String URL = "jdbc:postgresql://PUT_YOUR_DATABASE_NAME";
     static final String STUDENTS   = "SELECT * FROM graduate_student ORDER BY ssn";
     static final String PROFESSORS = "SELECT * FROM professor ORDER BY ssn";
     static final String PROJECTS   = "SELECT * FROM project ORDER BY pno";

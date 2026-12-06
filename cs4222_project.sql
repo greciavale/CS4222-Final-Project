@@ -1,3 +1,7 @@
+-- Grecia Vale
+-- Karan Kapadia
+-- William Lopez
+
 DROP TABLE IF EXISTS research_assistant, co_investigator, project, person,
                      graduate_student, department, professor CASCADE;
 
