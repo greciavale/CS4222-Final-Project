@@ -1,6 +1,6 @@
 # CS4222-Final-Project
 
-Grecia Vale,
+Grecia Campos,
 Karan Kapadia,
 William Lopez
 
